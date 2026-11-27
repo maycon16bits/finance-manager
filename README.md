@@ -36,7 +36,7 @@ A comprehensive personal finance management API built with Node.js, TypeScript, 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/maayconslv/finance-manager-api.git
+   git clone https://github.com/maycon16bits/finance-manager-api.git
    cd finance-manager-api
    ```
 
